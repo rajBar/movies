@@ -6,3 +6,4 @@
   url: tv
 - name: Restaurants
   url: restaurants
+  dev_only: true

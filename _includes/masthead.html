@@ -22,12 +22,12 @@
     </div>
     <div class="masthead-nav">
         <ul>
-            {% for item in site.data.navigation %}<li>
+            {% for item in site.data.navigation %}{% if item.dev_only != true or jekyll.environment == "development" %}<li>
                 <a href="{{ item.url | relative_url }}"
                     {% if page.nav == item.name %} class="is-selected" {% endif %}>
                     {{ item.name }}
                 </a>
-            </li>{% endfor %}
+            </li>{% endif %}{% endfor %}
         </ul>
     </div>
 </header>
